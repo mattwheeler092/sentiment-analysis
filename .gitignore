@@ -1,2 +1,59 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+env/
+venv/
+.venv/
+.conda/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Configuration files
+*.env
+*.ini
+*.cfg
+*.toml
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python dependency management
+poetry.lock
+Pipfile.lock
+
+# VSCode settings
+.vscode/
+*.code-workspace
+
+# PyCharm settings
+.idea/
+
+# Test coverage / pytest
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+.pytest_cache/
+
+# Build files
+build/
+dist/
+*.egg
+.eggs/
+
+# Notebook runtime data
+*.checkpoint
+
 */data/embeddings/*
 */data/input/*
