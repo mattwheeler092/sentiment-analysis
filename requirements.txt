@@ -1,0 +1,11 @@
+ipykernel
+matplotlib
+numpy==1.26.4  # need specific version to resolve PyTorch related error
+openai
+pandas
+safetensors
+scikit-learn
+tiktoken
+torch
+transformers
+wordcloud
